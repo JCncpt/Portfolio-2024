@@ -10145,11 +10145,15 @@ c {
   margin-top: 50px;
 }
 
-/* Home page demo reel: square (1:1) frame */
+/* Home page demo reel: square (1:1) frame, as tall as the screen allows */
 .w-background-video:has(> .videoreel) {
-  width: min(500px, 100%);
+  width: min(100%, calc(100vh - 160px));
   height: auto;
   aspect-ratio: 1 / 1;
-  margin-left: auto;
-  margin-right: auto;
+  margin: 80px auto;
+}
+@media screen and (max-width: 767px) {
+  .w-background-video:has(> .videoreel) {
+    margin: 40px auto;
+  }
 }
