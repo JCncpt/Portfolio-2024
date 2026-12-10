@@ -10158,3 +10158,16 @@ c {
     aspect-ratio: 1 / 1;
   }
 }
+
+/* Winning Ads page: same video cards as the Videos page, wrapping into rows */
+.ads-gallery {
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 50px;
+  padding: 0 20px;
+}
+.ads-gallery .gallery-video {
+  width: 340px;
+  max-width: 100%;
+  display: block;
+}
