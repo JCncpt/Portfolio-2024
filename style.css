@@ -10144,3 +10144,11 @@ c {
   align-items: center;
   margin-top: 50px;
 }
+
+/* Home page demo reel: 3:4 (portrait) frame that fits the screen height */
+.w-background-video:has(> .videoreel) {
+  width: min(100%, calc((100vh - 160px) * 3 / 4));
+  height: auto;
+  aspect-ratio: 3 / 4;
+  margin: 40px auto;
+}
