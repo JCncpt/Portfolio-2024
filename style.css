@@ -10145,10 +10145,16 @@ c {
   margin-top: 50px;
 }
 
-/* Home page demo reel: 3:4 (portrait) frame that fits the screen height */
+/* Home page demo reel: 4:3 on desktop (fits the screen height), 1:1 on phones */
 .w-background-video:has(> .videoreel) {
-  width: min(100%, calc((100vh - 160px) * 3 / 4));
+  width: min(100%, calc((100vh - 160px) * 4 / 3));
   height: auto;
-  aspect-ratio: 3 / 4;
+  aspect-ratio: 4 / 3;
   margin: 40px auto;
+}
+@media screen and (max-width: 767px) {
+  .w-background-video:has(> .videoreel) {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+  }
 }
