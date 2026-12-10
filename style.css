@@ -10163,11 +10163,14 @@ c {
 .ads-gallery {
   flex-wrap: wrap;
   align-items: flex-start;
-  gap: 50px;
+  gap: 40px;
   padding: 0 20px;
 }
 .ads-gallery .gallery-video {
-  width: 340px;
+  width: 300px;
   max-width: 100%;
   display: block;
+}
+.hover-text {
+  white-space: nowrap;
 }
