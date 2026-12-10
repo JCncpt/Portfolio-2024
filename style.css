@@ -10180,3 +10180,24 @@ c {
   overflow: hidden; clip: rect(0 0 0 0);
   white-space: nowrap;
 }
+
+/* Videos page: fit four per row on wide screens, wrap on smaller ones */
+.video-gallery,
+.video-gallery1 {
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 40px;
+  padding: 0 20px;
+}
+.video-gallery:not(.ads-gallery) .gallery-video,
+.video-gallery1 .gallery-video {
+  display: block;
+  width: clamp(260px, calc((100vw - 200px) / 4), 500px);
+  max-width: 100%;
+}
+@media screen and (max-width: 600px) {
+  .video-gallery:not(.ads-gallery) .gallery-video,
+  .video-gallery1 .gallery-video {
+    width: calc(100vw - 40px);
+  }
+}
